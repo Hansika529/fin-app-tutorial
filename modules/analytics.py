@@ -14,18 +14,15 @@ def render():
     # ============================================================
 
     stock_options = {
-        "Apple": "AAPL",
-        "Microsoft": "MSFT",
-        "NVIDIA": "NVDA",
-        "Reliance": "RELIANCE.NS",
-        "TCS": "TCS.NS",
-        "Infosys": "INFY.NS"
-    }
+        "City Union": "CUB",
+        "HDFC Bank": "HDFCBANK",
+        "AXIS Bank": "AXISBANK",
+        "Federal Bank": "FEDERALBNK"}
 
     selected_assets = st.multiselect(
         "Select Assets",
         options=list(stock_options.keys()),
-        default=["Apple", "Microsoft", "NVIDIA"]
+        default=["CUB", "HDFCBANK", "AXISBANK"]
     )
 
     period = st.selectbox(
